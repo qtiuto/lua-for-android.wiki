@@ -159,7 +159,7 @@ inside a body.
 
       Gets an object representing the super object of current object.
       This method is designed for calling super method in the proxy
-      callback. Or you can call use it to call override method.
+      callback. Or you can use it to call override method.
       `super(obj).instanceof(typeof(obj))` may still return true.
       `super(obj).class` and `typeof(super(obj))` will return the super type.
       `super(obj).getClass()` is the same as `obj.getClass()`.
@@ -170,7 +170,7 @@ inside a body.
 
   * <a name='typeof'> **typeof** </a>
 
-      Gets the type of given obj
+      Gets the type of given obj.
 
       Usage:`typeof(obj)`
 
@@ -191,7 +191,7 @@ inside a body.
       Usage:`sync(object,function()... end)`
       
       Note: before lua 5.3, **yield** is not supported cause it will break lock scope and have
-       object unlocked
+       object unlocked.
       
   * <a name='object'> **object** </a>:  
   
