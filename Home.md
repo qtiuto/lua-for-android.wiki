@@ -38,9 +38,9 @@
       
   * **[proxy](Functions#proxy)** 
   
-### [Multi-thread Support](Multi-thread-Support)
+#### [Multi-thread Support](Multi-thread-Support)
     
-### [Member Access](Member-Access)
+#### [Member Access](Member-Access)
       
 #### [Type Specification](Type-Specification)
      
