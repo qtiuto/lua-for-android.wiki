@@ -1,3 +1,4 @@
+
 ### Restrict
 
   Make sure your code won't keep more than 10000 java object in global table or referred by global table.
