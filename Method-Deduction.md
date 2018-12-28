@@ -27,7 +27,7 @@ If type is supplied,the closet type is considered first.
    below layout 
    
    ```lua
-      {methodName=function() end,m2=function () end,...}
+      {methodName1=function() end,methodName2=function () end,...}
    ```
    
    and the type is interface,
