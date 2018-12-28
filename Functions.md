@@ -45,7 +45,7 @@ inside a body.
   * <a name='using'> **using** </a>:
   
       Import all of the classes under the specified package, or add a external class loader.
-      See **[import](https://github.com/qtiuto/lua-for-android/wiki/Functions#import)** for the import way.
+      See **[import](#import)** for the import way.
       
       Usage:  `using  'java.lang'`or using(externalClassLoader)
       
