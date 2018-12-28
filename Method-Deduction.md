@@ -1,6 +1,6 @@
-If type is supplied,the closet type is considered first.
+If type is supplied,the closest type is considered first.
      
-   For integer value,if it's in int32 range,then it's assumed to be 
+   For **integer** value,if it's in int32 range,then it's assumed to be 
    int.The rank is according to which range is closer to the value.
    Float type can accept integer value if no integer type found and 
    float is considered before double.For long type below lua 5.3,a 
@@ -8,21 +8,21 @@ If type is supplied,the closet type is considered first.
    by double,so long type accept i64 value also.Boxed type will be used
    if no primitive type found.
      
-   For float value,double has more weight than float.
+   For **float** value,double has more weight than float.
      
-   For string,if the type is char and the string length is one,then
+   For **string**,if the type is char and the string length is one,then
    ranks first,string ranks second,followed by any assignble from
    java.lang.String.
      
    For nil,treated as (Type)null;
      
-   For java object,evaluating in terms of class hierarchy.Specically,
+   For **java object**,evaluating in terms of class hierarchy.Specically,
    if no object type found for a boxed type, primitive type will be
    in consideration.
      
-   For function,any functional interface is considered ok
+   For **function**,any functional interface is considered ok
      
-   For table,if the type is convertible from table in registered
+   For **table**,if the type is convertible from table in registered
    table converters,the type is considered first,or if the value have the
    below layout 
    
@@ -30,18 +30,17 @@ If type is supplied,the closet type is considered first.
       {methodName1=function() end,methodName2=function () end,...}
    ```
    
-   and the type is interface,
-   then it's considered as an implementation for the interface.
+   and the type is a interface,then it's considered as an implementation for the interface.
    For a convertible type, no type can be superior to the other,
    so for specified class like Arrays.copyOf, where all th array types
    has the same weight, which method is chosen is unspecified. To clarify
    your intention, add a type before the table when calling a method.
    
-   Light user data is treated as integer.
+   **Light user data** is treated as integer.
    
-   Full user data is treated as null.
+   **Full user data** is treated as null.
    
-   If the method is vararg and its info is not remove by proguard, then
+   If the method is **vararg** and its info is not remove by proguard, then
    you can call it like java. e.g.
    ```lua
    using java.lang
