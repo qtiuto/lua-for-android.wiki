@@ -2,7 +2,7 @@ The module java is loaded once the lua state initialize with
    all its members exported to the global table if you specified
    importAllFunctions (default true) in the constructor of ScriptContext.
    And the global value **java** refers to the table. Note that
-   **java.type** is exported as **Type** to avoid conflict.
+   **java.type** is exported as **[Type](Functions#Type)** to avoid conflict.
    e.g.
    
    
