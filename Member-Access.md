@@ -1,4 +1,5 @@
 **Type** means a java type like **String**,**Object**. 
+**obj** means a java object
   
 Once you have a type from import or Type,you can access its  static 
    fields  like **Type.name** or  **Type\['name']** and its methods like 
@@ -28,7 +29,7 @@ Once you have a type from import or Type,you can access its  static
    **Type.assignableFrom(anotherType)** will return whether the object of this type can
     be cast to the other type if no static field or method named assignableFrom in that type.
      
-   **javaObject.instanceof(givenType)** will return whether the object  can
+   **obj.instanceof(givenType)** will return whether the object  can
    be cast to the given type if no non-static field or method named instanceof in that type.
    This is a short way for the **instanceof** method.
         
