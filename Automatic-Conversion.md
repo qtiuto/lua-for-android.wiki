@@ -1,5 +1,5 @@
  
-   For field set and method call or **proxy** return,lua object will be converted
+   For **field set** and **method call** or **[proxy](Functions#proxy)** return,lua object will be converted
    automatically according to the type.Type check ha thse same rule in 
    method deduction.If type check failed,an exception may be thrown
      
@@ -18,7 +18,7 @@
    provided.
      
    For **table**, if the table is convertible, it's converted by the table converter
-   else it's like call **proxy** with **super** set to the type and methods set to 
+   else it's like call **[proxy](Functions#proxy)** with **super** set to the type and methods set to 
    the table if it's valid to be converted. Additionally, generic type
    check and conversion will be performed automatically, that's to say, 'Type' such as 
    **List<Integer>**,**List<Short>** or **List<List<String>>** will be supported.
