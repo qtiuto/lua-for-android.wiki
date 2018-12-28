@@ -5,34 +5,35 @@
   limit for the number of java object a lua state can hold.
      
 ### [Functions](Functions)
-  * **[import](Functions#import)**:
+  * **[import](Functions#import)**
  
-  * **[using](Functions#using)**:
+  * **[using](Functions#using)**
   
-  * **[new](Functions#new)**: 
+  * **[new](Functions#new)** 
       
-  * **[newArray](Functions#newArray)**:  
+  * **[newArray](Functions#newArray)**  
 
-  * **[Type](Functions#Type)**:  
+  * **[Type](Functions#Type)**  
   
   * **[super](Functions#super)**
      
   * **[typeof](Functions#typeof)**
              
-  * **[instanceof](Functions#instanceof)**:  
+  * **[instanceof](Functions#instanceof)**  
 
-  * **[sync](Functions#sync)**:  
+  * **[sync](Functions#sync)**  
   
-  * **[object](Functions#object)**:  
+  * **[object](Functions#object)**  
 
   * **[unbox](Functions#unbox)**
+    
       
-  * **[charString](Functions#charString)**:  
+  * **[charString](Functions#charString)**  
  
-  * **[charValue](Functions#charValue)**:  
+  * **[charValue](Functions#charValue)**  
   
-  * **[try](Functions#try)**:    
+  * **[try](Functions#try)**    
        
-  * **[throw](Functions#throw)**:  
+  * **[throw](Functions#throw)**  
       
-  * **[proxy](Functions#proxy)**: 
+  * **[proxy](Functions#proxy)** 
