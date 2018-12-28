@@ -14,7 +14,7 @@ If type is supplied,the closest type is considered first.
    ranks first,string ranks second,followed by any assignble from
    java.lang.String.
      
-   For nil,treated as (Type)null;
+   For **nil**,treated as **(Type)null**;
      
    For **java object**,evaluating in terms of class hierarchy.Specically,
    if no object type found for a boxed type, primitive type will be
