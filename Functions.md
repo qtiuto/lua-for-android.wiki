@@ -157,18 +157,23 @@ inside a body.
       ```
   * <a name='super'> **super** </a>
 
-      Get an object representing the super object of current object.
+      Gets an object representing the super object of current object.
       This method is designed for calling super method in the proxy
       callback. Or you can call use it to call override method.
       `super(obj).instanceof(typeof(obj))` may still return true.
       `super(obj).class` and `typeof(super(obj))` will return the super type.
       `super(obj).getClass()` is the same as `obj.getClass()`.
       
+      Usage:`super(obj)`
+
       Equals to `obj.super`
+
   * <a name='typeof'> **typeof** </a>
 
-      Get the type of given obj
-      
+      Gets the type of given obj
+
+      Usage:`typeof(obj)`
+
       Equals to `Type(obj.class)` 
        
   * <a name='instanceof'> **instanceof** </a>:  
