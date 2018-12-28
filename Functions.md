@@ -42,7 +42,7 @@ inside a body.
       **"android.widget.\*"**, and **"android.app.\*"** are imported,but only
       **"java.lang.\*"** is allowed to be overwritten.
       
-  * **using**:
+  * <a name='using'> **using** </a>:
   
       Import all of the classes under the specified package, or add a external class loader.
       See **import** for the import way.
@@ -80,7 +80,7 @@ inside a body.
       
       If you add a external class loader, then any class inside it is available for **type** or **import**.
 
-  * **new**: 
+  * <a name='new'> **new** </a>: 
    
       Constructs a new instance.
       
@@ -98,7 +98,7 @@ inside a body.
        StringBuilder.new("haha")
       ```
       
-  * **newArray**:  
+  * <a name='newArray'> **newArray** </a>:  
   
       Constructs an array. 
        
@@ -120,7 +120,7 @@ inside a body.
       accepted,since only one type is acceptable.Auto conversion will
       be performed if needed.
       
-  * **Type**:  
+  * <a name='Type'> **Type** </a>:  
   
       Returns a type by give className,shortName or class
       
@@ -155,7 +155,7 @@ inside a body.
       ```lua
          ob,str=Type('Object','String') 
       ```
-  * **super**
+  * <a name='super'> **super** </a>
       Get an object representing the super object of current object.
       This method is designed for calling super method in the proxy
       callback. Or you can call use it to call override method.
@@ -164,11 +164,11 @@ inside a body.
       `super(obj).getClass()` is the same as `obj.getClass()`.
       
       Equals to `obj.super`
-  * **typeof**
+  * <a name='typeof'> **typeof** </a>
       Get the type of given obj
       
       Equals to `Type(obj.class)`        
-  * **instanceof**:  
+  * <a name='instanceof'> **instanceof** </a>:  
   
       To check whether the given object is an instance of the give type.
       
@@ -176,7 +176,7 @@ inside a body.
       
       Usage: `instanceof(object,type)`
       
-  * **sync**:  
+  * <a name='sync'> **sync** </a>:  
   
       Equals to **synchronized(object){...}**
       
@@ -185,7 +185,7 @@ inside a body.
       Note: before lua 5.3, **yield** is not supported cause it will break lock scope and have
        object unlocked
       
-  * **object**:  
+  * <a name='object'> **object** </a>:  
   
       Converts a lua object to java object,if no type provided, it works according to
       the following mapping,or it will works according to **Automatic Conversion** section
@@ -208,28 +208,28 @@ inside a body.
       --then i is a String object and k is an Integer object 
       ```
   
-  * **unbox**
+  * <a name='unbox'> **unbox** </a>
       UnBox a boxed value,e.g. java.lang.Integer-> int
       Object will not be changed when unboxing.This method
       is designed for map operation for type like SparseArray.
       
       Usage: 'unbox(boxedValue)'
       
-  * **charString**:  
+  * <a name='charString'> **charString** </a>:  
   
       Converts an integer to an one-character string by its value,e.g.
       10 -> '\n'
       
       Usage:`charString(integer)`
       
-  * **charValue**:  
+  * <a name='charValue'> **charValue** </a>:  
   
       Convert one-character string to an integer by its value,e.g.
       '\n'-> 10
       
       Usage:`charValue(on-character string)`
       
-  * **try**:
+  * <a name='try'> **try** </a>:
     
       Starts java try,both lua error and java exception are caught.
       
@@ -285,7 +285,7 @@ inside a body.
         Lua built-in function **pcall** can also catch the error,
         while **try** will append stacktrace info to the error but **pcall** won't. 
        
-  * **throw**:  
+  * <a name='throw'> **throw** </a>:  
   
       Throws a java exception, which ,while not an exception, will be converted to a string and
       wrapped as a **LuaException**, and finally, it will be caught by the above try function or 
@@ -304,7 +304,7 @@ inside a body.
         The call **throw(java excption object)** has the close meaning as **error(java exception object)**
         but differs by  throw adding stacktrace info to the exception while error won't
       
-  * **proxy**:  
+  * <a name='proxy'> **proxy** </a>:  
   
       To implement interfaces ,alternatively plus with extending a class
       
