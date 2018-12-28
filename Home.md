@@ -1,11 +1,11 @@
 
-### Restrict
+#### Restrict
 
   Make sure your code won't keep more than 10000 java object in global table or referred by global table.
   Jni actually has global reference number limit (51200) and to avoid meeting this limit. I set a custom
   limit for the number of java object a lua state can hold.
      
-### [Functions](Functions)
+#### [Functions](Functions)
   * **[import](Functions#import)**
  
   * **[using](Functions#using)**
@@ -42,19 +42,19 @@
     
 ### [Member Access](Member-Access)
       
-### [Type Specification](Type-Specification)
+#### [Type Specification](Type-Specification)
      
-### [Method Deduction](Method-Deduction)
+#### [Method Deduction](Method-Deduction)
   
-### [Automatic Conversion](Automatic-Conversion)
+#### [Automatic Conversion](Automatic-Conversion)
             
-### [Module Name in Lua](Module-Name-in-Lua)
+#### [Module Name in Lua](Module-Name-in-Lua)
       
-### [ScriptContext Api](ScriptContext-Api)
+#### [ScriptContext Api](ScriptContext-Api)
 
-### [ClassBuilder Api](ClassBuilder-Api)
+#### [ClassBuilder Api](ClassBuilder-Api)
  
-### [LUA FILE SYSTEM API](LUA-FILE-SYSTEM-API)
+#### [LUA FILE SYSTEM API](LUA-FILE-SYSTEM-API)
 
-### More     
+#### More     
    For more information,see [java doc](https://qtiuto.github.io/lua-for-android).
