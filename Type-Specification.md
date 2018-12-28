@@ -1,1 +1,1 @@
- You can add a type before the arg in method call,**[new](Functions#new)**,**[newArray](Functions#newArray)** or the args in **[proxy](Functions#proxy)**,so as to indicate the type you wish the argument to be, and then  have the proper method or constructor to be called.
+ You can add a type before the arg in **method call**,**[new](Functions#new)**,**[newArray](Functions#newArray)** or the **args** in **[proxy](Functions#proxy)**,so as to indicate the type you wish the argument to be, and then  have the proper method or constructor to be called.
