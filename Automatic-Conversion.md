@@ -30,4 +30,4 @@
    **Userdata** is treated as integer.
       
    Note: All primitive types accept their boxed types and all boxed types
-   accept their primitive types. Autobox and auto-unbox will be performed
+   accept their primitive types. Autobox and auto-unbox will be performed if necessary.
