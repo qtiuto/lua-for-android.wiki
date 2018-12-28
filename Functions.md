@@ -156,6 +156,7 @@ inside a body.
          ob,str=Type('Object','String') 
       ```
   * <a name='super'> **super** </a>
+
       Get an object representing the super object of current object.
       This method is designed for calling super method in the proxy
       callback. Or you can call use it to call override method.
