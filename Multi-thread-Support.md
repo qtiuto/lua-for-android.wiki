@@ -1,4 +1,4 @@
-A userdata named 'cross' is imported to support cross-thread communication.
+A userdata named **'cross'** is imported to support cross-thread communication.
    It behaves like a table,so you can just put any lua object to 
    it.
    
