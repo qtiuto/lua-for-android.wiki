@@ -31,7 +31,7 @@ Once you have a type from import or Type,you can access its  static
      
    **obj.instanceof(givenType)** will return whether the object  can
    be cast to the given type if no non-static field or method named instanceof in that type.
-   This is a short way for the **[instanceof](Functions#newinstanceof** method.
+   This is a short way for the **[instanceof](Functions#newinstanceof)** method.
    
    **obj.super** returns a super object for the given object. It's provided to call
       super methods which may be override. This is a short way for the **[super](Functions#super)** method.
