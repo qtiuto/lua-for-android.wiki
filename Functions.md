@@ -190,8 +190,7 @@ inside a body.
       
       Usage:`sync(object,function()... end)`
       
-      Note: before lua 5.3, **yield** is not supported cause it will break lock scope and have
-       object unlocked.
+      Note: before lua 5.3, **yield** is not supported inside the passed in function cause it will break lock scope and have object unlocked.
       
   * <a name='object'> **object** </a>:  
   
@@ -288,7 +287,7 @@ inside a body.
        the error code and the exception on error and nil on the other cases.
        The type can be a type name string rather than a java type.
        
-       Note:**yeild** is supported inside any function you passed in since lua 5.3,
+       Note:**yield** is supported inside any function you passed in since lua 5.3,
         but finally function may be un-called if yield not return. 
         Lua built-in function **pcall** can also catch the error,
         while **try** will append stacktrace info to the error but **pcall** won't. 
