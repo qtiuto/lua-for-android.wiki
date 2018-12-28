@@ -11,7 +11,7 @@ Class Builder is imported default to support dynamic class generation.
    ```
    All type arguments can only be string or class though they're specified as Object.
    
-   For Annotation,it's represented by a table(in java Map<Object,Object>), the annotation class can be the table[1] or table.type. The rest fields for the annotation are searched in the table. If table[2] is not nil,then it's set as the value field for the annotation. Static values for the annotation field can only be string,class,primitive types, or enum
+   For Annotation, it's represented by a table(in java Map<Object,Object>), the annotation class can be the table[1] or table.type. The rest fields for the annotation are searched in the table. If table[2] is not nil,then it's set as the value field for the annotation. Static values for the annotation field can only be string,class,primitive types, or enum
    
    Lua Function should be generated for a real lua function rather than from 
    a java implementation.
