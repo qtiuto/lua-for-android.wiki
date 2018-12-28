@@ -376,7 +376,7 @@ inside a body.
        If you passed an object to extend,then the proxy object is 
        directly allocated and have all fields from the object to be
        copied into the return object without constructor call.
-       See `ClassBuilder#cloneFromSuper` for more information
+       See **[ClassBuilder#cloneFromSuper](https://qtiuto.github.io/lua-for-android/Chinese/com/oslorde/luadroid/ClassBuilder.html#cloneFromSuper-java.lang.Class-java.lang.Object-)** for more information
        
        Interface implementation is supported by **java.lang.reflect.Proxy**
        but class extension is supported by **dexmaker**, which may consume
