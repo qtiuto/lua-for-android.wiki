@@ -3,20 +3,20 @@ If type is supplied, the closest type is considered first.
    For **integer** value, if it's in int32 range, then it's assumed to be 
    int. The rank is according to which range is closer to the value.
    Float type can accept integer value if no integer type found and 
-   float is considered before double.For long type below lua 5.3,a 
+   float is considered before double. For long type below lua 5.3, a 
    library call 'i64' is imported to represent value can't be represent
-   by double,so long type accept i64 value also.Boxed type will be used
+   by double, so long type accept i64 value also. Boxed type will be used
    if no primitive type found.
      
    For **float** value, double has more weight than float.
      
-   For **string**, if the type is char and the string length is one,then
-   ranks first,string ranks second,followed by any assignble from
-   java.lang.String.
+   For **string**, if the type is char and the string length is one,  then
+   ranks first,  string ranks second, followed by any assignable from
+   **java.lang.String**.
      
    For **nil**, treated as **(Type)null**;
      
-   For **java object**, evaluating in terms of class hierarchy.Specically,
+   For **java object**, evaluating in terms of class hierarchy. Specifically,
    if no object type found for a boxed type, primitive type will be
    in consideration.
      
