@@ -1,4 +1,4 @@
-Java doc is [here](https://qtiuto.github.io/lua-for-android/Chinese/com/oslorde/luadroid/ScriptContext.html)
+Java doc is [here](https://qtiuto.github.io/lua-for-android/English/com/oslorde/luadroid/ScriptContext.html)
 * constructor:see Module name in lua and proxy
      
 * compile:return a Compiled Script you can pass to run
