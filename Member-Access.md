@@ -1,3 +1,4 @@
+**Type** means a java type like **String**,**Object**.   
 Once you have a type from import or Type,you can access its  static 
    fields  like **Type.name** or  **Type\['name']** and its methods like 
    **Type.name(...)** or **Type\['name'](...)**. Once you got a java object 
