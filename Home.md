@@ -27,8 +27,7 @@
   * **[object](Functions#object)**  
 
   * **[unbox](Functions#unbox)**
-    
-      
+ 
   * **[charString](Functions#charString)**  
  
   * **[charValue](Functions#charValue)**  
@@ -56,3 +55,6 @@
 ### [ClassBuilder Api](ClassBuilder-Api)
  
 ### [LUA FILE SYSTEM API](LUA-FILE-SYSTEM-API)
+
+### More     
+   For more information,see [java doc](https://qtiuto.github.io/lua-for-android).
