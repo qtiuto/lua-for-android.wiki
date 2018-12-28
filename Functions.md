@@ -73,12 +73,12 @@ inside a body.
       and return class list from classdefs since Android L. Dalvik need no optimization as no sort is
       performed, and current art runtime has been optimize by getClassList.
       
-      For **non-ascii** characters or '$' or '-' in class name, see **import**
+      For **non-ascii** characters or '$' or '-' in class name, see **[import](#import)**
       
       If a previously imported class has the same name with the a class under the package,
       then the class won't be imported, but the previous class will be set to the globle table.
       
-      If you add a external class loader, then any class inside it is available for **type** or **import**.
+      If you add a external class loader, then any class inside it is available for **[Type](#Type)** or **[import](#import)**.
 
   * <a name='new'> **new** </a>: 
    
@@ -137,7 +137,7 @@ inside a body.
       Note:
       In module java the name is "type",the global function is
       changed to upper case to avoid conflict with the internal
-      function **type**,which returns the type of a lua object.
+      function **[type](http://www.lua.org/manual/5.3/manual.html#pdf-type)**,which returns the type of a lua object.
       
       To get a primitive type,pass it's name,e.g to get 'int',
       pass in 'int', rather than jni identifier 'I'.
@@ -165,9 +165,11 @@ inside a body.
       
       Equals to `obj.super`
   * <a name='typeof'> **typeof** </a>
+
       Get the type of given obj
       
-      Equals to `Type(obj.class)`        
+      Equals to `Type(obj.class)` 
+       
   * <a name='instanceof'> **instanceof** </a>:  
   
       To check whether the given object is an instance of the give type.
