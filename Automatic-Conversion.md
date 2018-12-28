@@ -19,15 +19,15 @@
      
    For **table**, if the table is convertible, it's converted by the table converter
    else it's like call **proxy** with **super** set to the type and methods set to 
-   the table if it's valid to be converted to be proxied. Additionally, generic type
-   check and conversion will be performed automatically, That's to say, 'Type' such as 
-   List<Integer>,List<Short> or List<List<String>> will be supported.
+   the table if it's valid to be converted. Additionally, generic type
+   check and conversion will be performed automatically, that's to say, 'Type' such as 
+   **List<Integer>**,**List<Short>** or **List<List<String>>** will be supported.
    
-   Actually, the  table converter is a little bit inefficient cause it needs to
-   store a lua table to a c++ vector and then to a java map and finally to the object specified
+   Actually, the table converter is a little bit inefficient cause it needs to
+   store a lua table to a c++ vector and then to a java map and finally to the object specified.
    If you really care about efficiency, avoid using table auto cast.
      
-   **User data** is treated as integer.
+   **Userdata** is treated as integer.
       
    Note: All primitive types accept their boxed types and all boxed types
-   accept their primitive types.Autobox and auto-unbox will be performed
+   accept their primitive types. Autobox and auto-unbox will be performed
