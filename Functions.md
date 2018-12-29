@@ -78,6 +78,8 @@ inside a body.
       If a previously imported class has the same name with the a class under the package,
       then the class won't be imported, but the previous class will be set to the globle table.
       
+      using is not a really stable feature cause it's only available for known android version. Any new android version may break it's implementation expectation. If the device doesn't have enough memory, memory allocation error may occur, especially for old android version under 5.0. If you really care about stability, use import to feed your need. The function is design for saving time.
+      
       If you add a external class loader, then any class inside it is available for **[Type](#Type)** or **[import](#import)**.
 
   * <a name='new'> **new** </a>: 
