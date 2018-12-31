@@ -12,10 +12,10 @@ inside a body.
     
      ```lua
          import "android.os.*"
-         local p=Type('Process')
+         local p=type_('Process')
          p.myPid()
          --or 
-         local pr=Type('android.os.Process')
+         local pr=type_('android.os.Process')
          pr.myPid()
      ```
      
@@ -114,7 +114,7 @@ inside a body.
       
       e.g.
       ```lua
-        newArray(Type('String'),3,'hfh','hfht')
+        newArray(type_('String'),3,'hfh','hfht')
         --or
         new(Type('int[]'),-1,1,2,3)
       ```
@@ -126,14 +126,14 @@ inside a body.
   
       Returns a type by give className,shortName or class
       
-      Usage:`Type(full name)` or `Type(short name)` or` Type(Class Object)`
+      Usage:`type_(full name)` or `type_(short name)` or` type_(Class Object)`
       
       ```lua
-         Type('java.lang.Object')
+         type_('java.lang.Object')
          --or
-         Type('Object') -- the package must be imported
+         type_('Object') -- the package must be imported
          --or
-         Type(Type('java.lang.Object').class)
+         type_(type_('java.lang.Object').class)
       ```
       
       Note:
@@ -178,7 +178,7 @@ inside a body.
 
       Usage:`typeof(obj)`
 
-      Equals to `Type(obj.class)` 
+      Equals to `type_(obj.class)` 
        
   * <a name='instanceof'> **instanceof** </a>:  
   
@@ -307,7 +307,7 @@ inside a body.
       
       e.g.
       ```lua
-         throw(Type('RuntimeException')("haha"))
+         throw(type_('RuntimeException')("haha"))
          throw "Ha Ha"
      ```
       Notice:
@@ -368,7 +368,7 @@ inside a body.
       equals(obj)
       --or
       proxy{
-       super=Type('ArrayList'),
+       super=type_('ArrayList'),
        methods={
         equals=function(obj,thiz) return obj==thiz end
        },
