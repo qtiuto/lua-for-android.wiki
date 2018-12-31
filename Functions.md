@@ -122,7 +122,7 @@ inside a body.
       accepted,since only one type is acceptable.Auto conversion will
       be performed if needed.
       
-  * <a name='Type'> **Type** </a>:  
+  * <a name='type_'> **type_** </a>:  
   
       Returns a type by give className,shortName or class
       
@@ -138,8 +138,10 @@ inside a body.
       
       Note:
       In module java the name is "type",the global function is
-      changed to upper case to avoid conflict with the internal
+      changed to **'type_'** to avoid conflict with the internal
       function **[type](http://www.lua.org/manual/5.3/manual.html#pdf-type)**,which returns the type of a lua object.
+      
+      The name is used to to **'Type'** while I suddenly find out that `using java.lang.reflect` will overlap the name. So I change it to **'type_'**
       
       To get a primitive type,pass it's name,e.g to get 'int',
       pass in 'int', rather than jni identifier 'I'.
@@ -155,7 +157,7 @@ inside a body.
       the args number. e.g.
       
       ```lua
-         ob,str=Type('Object','String') 
+         ob,str=type_('Object','String') 
       ```
   * <a name='super'> **super** </a>
 
