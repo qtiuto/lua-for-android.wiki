@@ -1,11 +1,11 @@
 #### [Functions](Functions)
-  * **[import](Functions#import)**
+  - **[import](Functions#import)**
  
-  * **[using](Functions#using)**
+  - **[using](Functions#using)**
   
-  * **[new](Functions#new)** 
+  - **[new](Functions#new)** 
       
-  * **[newArray](Functions#newArray)**  
+  - **[newArray](Functions#newArray)**  
 
   * **[Type](Functions#Type)**  
   
