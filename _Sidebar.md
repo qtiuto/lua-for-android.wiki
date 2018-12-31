@@ -1,4 +1,4 @@
-#### [Functions](Functions)
+1. #### [Functions](Functions)
   - **[import](Functions#import)**
  
   - **[using](Functions#using)**
@@ -31,13 +31,13 @@
       
   - **[proxy](Functions#proxy)** 
   
-#### [Multi-thread Support](Multi-Thread-Support)
+2. #### [Multi-thread Support](Multi-Thread-Support)
     
-#### [Member Access](Member-Access)
+3. #### [Member Access](Member-Access)
       
-#### [Type Specification](Type-Specification)
+4. #### [Type Specification](Type-Specification)
      
-#### [Method Deduction](Method-Deduction)
+5. #### [Method Deduction](Method-Deduction)
   
 #### [Automatic Conversion](Automatic-Conversion)
             
