@@ -1,4 +1,4 @@
-#### [Functions](Functions)
+<details><summary>#### [Functions](Functions)</summary>
   - **[import](Functions#import)**
  
   - **[using](Functions#using)**
@@ -30,7 +30,7 @@
   - **[throw](Functions#throw)**  
       
   - **[proxy](Functions#proxy)** 
-  
+</details>
 #### [Multi-thread Support](Multi-Thread-Support)
     
 #### [Member Access](Member-Access)
