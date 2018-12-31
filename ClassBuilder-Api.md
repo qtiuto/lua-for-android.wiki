@@ -7,7 +7,7 @@ Class Builder is imported default to support dynamic class generation.
    
    ```lua
     ClassBuilder.declare().addMethod("run","V",function () print "ggg" end)
-   .newInstance(Type("Object")()).run()
+   .newInstance(type_("Object")()).run()
    ```
    All type arguments can only be string or class though they're specified as Object.
    
