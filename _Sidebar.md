@@ -1,5 +1,6 @@
-#### [Functions](Functions) 
-<details> <summary> expand</summary>
+#### [Functions](Functions)
+
+<details> 
 
   - **[import](Functions#import)**
  
