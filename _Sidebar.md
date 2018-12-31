@@ -1,5 +1,5 @@
 #### [Functions](Functions)
-  - **[import](Functions#import)**
+  -- **[import](Functions#import)**
  
   - **[using](Functions#using)**
   
@@ -7,29 +7,29 @@
       
   - **[newArray](Functions#newArray)**  
 
-  * **[Type](Functions#Type)**  
+  - **[Type](Functions#Type)**  
   
-  * **[super](Functions#super)**
+  - **[super](Functions#super)**
      
-  * **[typeof](Functions#typeof)**
+  - **[typeof](Functions#typeof)**
              
-  * **[instanceof](Functions#instanceof)**  
+  - **[instanceof](Functions#instanceof)**  
 
-  * **[sync](Functions#sync)**  
+  - **[sync](Functions#sync)**  
   
-  * **[object](Functions#object)**  
+  - **[object](Functions#object)**  
 
-  * **[unbox](Functions#unbox)**
+  - **[unbox](Functions#unbox)**
  
-  * **[charString](Functions#charString)**  
+  - **[charString](Functions#charString)**  
  
-  * **[charValue](Functions#charValue)**  
+  - **[charValue](Functions#charValue)**  
   
-  * **[try](Functions#try)**    
+  - **[try](Functions#try)**    
        
-  * **[throw](Functions#throw)**  
+  - **[throw](Functions#throw)**  
       
-  * **[proxy](Functions#proxy)** 
+  - **[proxy](Functions#proxy)** 
   
 #### [Multi-thread Support](Multi-Thread-Support)
     
