@@ -1,5 +1,5 @@
 #### [Functions](Functions)
-  -- **[import](Functions#import)**
+  - **[import](Functions#import)**
  
   - **[using](Functions#using)**
   
