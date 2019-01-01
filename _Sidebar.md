@@ -35,7 +35,7 @@
   - **[proxy](Functions#proxy)** 
 </details>
 
-#### [Custom features](Custom-Features)
+#### [Custom Features](Custom-Features)
 
 #### [Multi-thread Support](Multi-Thread-Support)
     
