@@ -1,4 +1,4 @@
-1. Object call
+- #### Object call
 
 An Object can be call with a table to set its fields.
 Given a class like
@@ -23,7 +23,8 @@ Never use this syntax with List and its implementation types,`ArrayList(){1,2,4}
 
 To allocate a Bean class, you can use `sun.misc.unsafe` to achieve your goal.
 
-2. Extending methods
+- ####Extending methods
+
 Add a custom lua function as a object method is allowed.
 The syntax is followed
 ```lua
