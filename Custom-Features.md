@@ -23,9 +23,9 @@ Never use this syntax with List and its implementation types,`ArrayList(){1,2,4}
 
 To allocate a Bean class, you can use `sun.misc.unsafe` to achieve your goal.
 
-- ####Extending methods
+- #### Extending methods
 
-Add a custom lua function as a object method is allowed.
+   Add a custom lua function as a object method is allowed.
 The syntax is followed
 ```lua
 using 'java.lang'
