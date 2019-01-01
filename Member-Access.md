@@ -21,7 +21,7 @@ Once you have a type from import or Type,you can access its  static
      
    **Note:**
      
-   **Type.class** will return the class object represented by the type
+   **Type.class** will return the class object represented by the type.It's quite faster than getClass() call.
    
    **Type.new(args...)** will construct a new object like **[new](Functions#new)** does if no
    static field or method named new in that type.This is syntax sugar for **[new](Functions#new)**. 
@@ -34,7 +34,7 @@ Once you have a type from import or Type,you can access its  static
    This is a short way for the **[instanceof](Functions#newinstanceof)** method.
    
    **obj.super** returns a super object for the given object. It's provided to call
-      super methods which may be override. This is a short way for the **[super](Functions#super)** method.
+      super methods which may be override. This is a short way for the **[super](Functions#super)** method
    
    **'.length'** of an array object will return its length,you can use **'#'** 
    operator to get the length of an array object also.'#' operator also
