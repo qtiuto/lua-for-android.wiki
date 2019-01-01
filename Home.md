@@ -37,6 +37,8 @@
   * **[throw](Functions#throw)**  
       
   * **[proxy](Functions#proxy)** 
+
+#### [Custom Features](Custom-Features)
   
 #### [Multi-thread Support](Multi-thread-Support)
     
