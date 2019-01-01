@@ -21,7 +21,7 @@ Once you have a type from import or Type,you can access its  static
      
    **Note:**
      
-   **Type.class** will return the class object represented by the type.It's quite faster than getClass() call.
+   **Type.class** will return the class object represented by the type.
    
    **Type.new(args...)** will construct a new object like **[new](Functions#new)** does if no
    static field or method named new in that type.This is syntax sugar for **[new](Functions#new)**. 
