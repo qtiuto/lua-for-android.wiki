@@ -5,7 +5,7 @@ The source of this project is [here](https://github.com/qtiuto/lua-for-android/t
 
 But there's still some change from the original lua ffi library:
  
-1. From lua 5.3, int64 type is return as a integer from c call.
+1. From lua 5.3, int64 result is return as an integer from c call except for uintptr type.
 2. A lua number ,when pass as a vararg, is firstly seen as an integer if it's equal to an integer then a floating point value. To pass a new integer floating point value in variadic argument passing, use ffi.new .
 3. ffi.i64 and ffi.u64 is no longer available since lua 5.3 .
 4. libgcc is not available on Android.
