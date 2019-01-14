@@ -1,5 +1,5 @@
 The project is originally from https://github.com/facebookarchive/luaffifb ,and I copy it from https://github.com/dibyendumajumdar/ravi-ffi .
-You can get some usage from the [luajit ffi page](http://luajit.org/ext_ffi.html).
+You can get some tutorial from the [luajit ffi page](http://luajit.org/ext_ffi.html).
 
 But there's still some change from the original one. 
 1. From lua 53, int64 type is return as a integer from c call.
