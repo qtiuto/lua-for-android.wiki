@@ -1,7 +1,7 @@
 The project is originally from https://github.com/facebookarchive/luaffifb ,and I copy it from https://github.com/dibyendumajumdar/ravi-ffi .
 You can get some tutorial from the [luajit ffi page](http://luajit.org/ext_ffi.html).
 
-The source of this project is [here](https://github.com/qtiuto/lua-for-android/luaffi)
+The source of this project is [here](https://github.com/qtiuto/lua-for-android/tree/master/luaffi).
 
 But there's still some change from the original lua ffi library:
  
