@@ -14,6 +14,6 @@ But there's still some change from the original lua ffi library:
 
 Some known bugs:
 
-1. null pointer in c/c++ is not equal to nil in lua
-1. complex number must be declared by ffi.new or ffi.cast
+1. null pointer in c/c++ is not equal to nil in lua.
+1. complex number must be declared by ffi.new or ffi.cast.
 1. directly pass integer lower than 0x100000000 as int64 integer in variadic argument passing in 32bit platform is not supported, cause it's resolved as int32 type.
