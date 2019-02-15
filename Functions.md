@@ -116,7 +116,7 @@ inside a body.
       ```lua
         newArray(type_('String'),3,'hfh','hfht')
         --or
-        new(Type('int[]'),-1,1,2,3)
+        new(Type('int[]'),4,-1,1,2,3)
       ```
       Note:Never pass a type into the initial args.Type cast won't be 
       accepted,since only one type is acceptable.Auto conversion will
