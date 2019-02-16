@@ -12,10 +12,10 @@ inside a body.
     
      ```lua
          import "android.os.*"
-         local p=type_('Process')
+         local p=class('Process')
          p.myPid()
          --or 
-         local pr=type_('android.os.Process')
+         local pr=class('android.os.Process')
          pr.myPid()
      ```
      
@@ -114,7 +114,7 @@ inside a body.
       
       e.g.
       ```lua
-        newArray(type_('String'),3,'hfh','hfht')
+        newArray(class('String'),3,'hfh','hfht')
         --or
         new(Type('int[]'),4,-1,1,2,3)
       ```
@@ -122,26 +122,26 @@ inside a body.
       accepted,since only one type is acceptable.Auto conversion will
       be performed if needed.
       
-  * <a name='type_'> **type_** </a>:  
+  * <a name='class'> **class** </a>:  
   
       Returns a type by give className,shortName or class
       
-      Usage:`type_(full name)` or `type_(short name)` or` type_(Class Object)`
+      Usage:`class(full name)` or `class(short name)` or` class(Class Object)`
       
       ```lua
-         type_('java.lang.Object')
+         class('java.lang.Object')
          --or
-         type_('Object') -- the package must be imported
+         class('Object') -- the package must be imported
          --or
-         type_(type_('java.lang.Object').class)
+         class(class('java.lang.Object').class)
       ```
       
       Note:
       In module java the name is "type",the global function is
-      changed to **'type_'** to avoid conflict with the internal
+      changed to **'class'** to avoid conflict with the internal
       function **[type](http://www.lua.org/manual/5.3/manual.html#pdf-type)**,which returns the type of a lua object.
       
-      The name is used to to **'Type'** while I suddenly find out that `using java.lang.reflect` will overlap the name. So I change it to **'type_'**
+      The name is used to to **'Type'** while I suddenly find out that `using java.lang.reflect` will overlap the name. So I change it to **'class'**
       
       To get a primitive type,pass it's name,e.g to get 'int',
       pass in 'int', rather than jni identifier 'I'.
@@ -157,7 +157,7 @@ inside a body.
       the args number. e.g.
       
       ```lua
-         ob,str=type_('Object','String') 
+         ob,str=class('Object','String') 
       ```
   * <a name='super'> **super** </a>
 
@@ -178,7 +178,7 @@ inside a body.
 
       Usage:`typeof(obj)`
 
-      Equals to `type_(obj.class)` 
+      Equals to `class(obj.class)` 
        
   * <a name='instanceof'> **instanceof** </a>:  
   
@@ -307,7 +307,7 @@ inside a body.
       
       e.g.
       ```lua
-         throw(type_('RuntimeException')("haha"))
+         throw(class('RuntimeException')("haha"))
          throw "Ha Ha"
      ```
       Notice:
@@ -368,7 +368,7 @@ inside a body.
       equals(obj)
       --or
       proxy{
-       super=type_('ArrayList'),
+       super=class('ArrayList'),
        methods={
         equals=function(obj,thiz) return obj==thiz end
        },
