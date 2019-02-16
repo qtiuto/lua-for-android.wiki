@@ -8,7 +8,7 @@
       
   - **[newArray](Functions#newArray)**  
 
-  - **[Type](Functions#Type)**  
+  - **[class](Functions#class)**  
   
   - **[super](Functions#super)**
      
