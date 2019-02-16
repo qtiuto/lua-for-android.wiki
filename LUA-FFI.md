@@ -6,7 +6,7 @@ The source of this project is [here](https://github.com/qtiuto/lua-for-android/t
 But there's still some change from the original lua ffi library:
  
 1. From lua 5.3, int64 result is return as an integer from c call except for uintptr type.
-2. A lua number ,when pass as a vararg, is firstly seen as an integer if it's equal to an integer then a floating point value. To pass a new integer floating point value in variadic argument passing, use ffi.new .
+2. ffi float type are supported.
 3. ffi.i64 and ffi.u64 is no longer available since lua 5.3 .
 4. libgcc is not available on Android.
 5. cData array can be iterate by ipairs or pairs and it's length can be retrieved by # operator now.
@@ -17,4 +17,4 @@ Some known bugs:
 
 1. null pointer in c/c++ is not equal to nil in lua.
 1. complex number must be declared by ffi.new or ffi.cast.
-1. directly pass integer lower than 0x100000000 as int64 integer in variadic argument passing in 32bit platform is not supported, cause it's resolved as int32 type.
+
