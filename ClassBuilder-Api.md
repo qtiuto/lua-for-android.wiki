@@ -6,8 +6,9 @@ Class Builder is imported default to support dynamic class generation.
    e.g.
    
    ```lua
-    ClassBuilder.declare().addMethod("run","V",function () print "ggg" end)
-   .newInstance(type_("Object")()).run()
+    local jutils= require 'jutils'
+    jutils.classBuilder.declare().addMethod("run","V",function () print "ggg" end)
+   .newInstance(class("Object")()).run()
    ```
    All type arguments can only be string or class though they're specified as Object.
    
