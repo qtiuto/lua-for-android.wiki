@@ -56,3 +56,7 @@
 #### [LUA FILE SYSTEM API](LUA-FILE-SYSTEM-API)
 
 #### [LUA FFI API](LUA-FFI)
+
+#### [luasec](https://github.com/brunoos/luasec/wiki)
+
+#### [luasocket](https://github.com/diegonehab/luasocket)
