@@ -164,8 +164,8 @@ inside a body.
       **'View$OnClickListener'** instead of **'View.OnClickListener'** or 
       **'OnClickListener'**
       
-      You can put in multiple args actually, and the return value is according to
-      the args number. e.g.
+      You can put in multiple args actually, and the return values are according to
+      the args' number. e.g.
       
       ```lua
          ob,str=class('Object','String') 
