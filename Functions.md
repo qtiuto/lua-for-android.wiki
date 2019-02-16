@@ -76,11 +76,11 @@ inside a body.
       For **non-ascii** characters or '$' or '-' in class name, see **[import](#import)**
       
       If a previously imported class has the same name with the a class under the package,
-      then the class won't be imported, but the previous class will be set to the globle table.
+      then the class won't be imported, but the previous class will be set to the global table.
       
       **using** is not a really stable feature cause it's only available for known android version. Any new android version may break it's implementation expectation. If the device doesn't have enough memory, memory allocation error may occur, especially for old android version under 5.0. If you really care about stability, use import to feed your need. The function is design for saving time.
       
-      If you add a external class loader, then any class inside it is available for **[Type](#Type)** or **[import](#import)**.
+      If you add a external class loader, then any class inside it is available for **[class](#class)** or **[import](#import)**.
 
   * <a name='new'> **new** </a>: 
    
@@ -141,7 +141,7 @@ inside a body.
       changed to **'class'** to avoid conflict with the internal
       function **[type](http://www.lua.org/manual/5.3/manual.html#pdf-type)**,which returns the type of a lua object.
       
-      The name is used to to **'Type'** while I suddenly find out that `using java.lang.reflect` will overlap the name. So I change it to **'class'**
+      The name is used to be **'Type'** while I suddenly find out that `using java.lang.reflect` will overlap the name. So I change it to **'class'**
       
       To get a primitive type,pass it's name,e.g to get 'int',
       pass in 'int', rather than jni identifier 'I'.
