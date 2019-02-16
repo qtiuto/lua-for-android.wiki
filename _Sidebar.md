@@ -47,7 +47,7 @@
             
 #### [Module Name in Lua](Module-Name-in-Lua)
 
-#### [Some utils] (Some utils)
+#### [Some utils](Some utils)
       
 #### [ScriptContext Api](ScriptContext-Api)
 
