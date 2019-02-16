@@ -62,5 +62,9 @@
 
 #### [LUA FFI API](LUA-FFI)
 
+#### [luasec](https://github.com/brunoos/luasec/wiki)
+
+#### [luasocket](https://github.com/diegonehab/luasocket)
+
 #### More     
    For more information,see [java doc](https://qtiuto.github.io/lua-for-android).
