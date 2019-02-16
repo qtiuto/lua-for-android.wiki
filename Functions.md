@@ -86,10 +86,15 @@ inside a body.
    
       Constructs a new instance.
       
-      Usage: `new(type,args...)`
+      Usage1: `new(type,args...)`
       
       This is equal to call  `type(args...)` or `type.new(args...)`.
+
+      Usage2: 'new(typeName,args...)'
       
+      The type name can be both short or full. Moreover, you can add array length to the type name.
+      So `new('String[][][]')` or `new ('String[1][2]')` or `new('int[1][2]',{2,4})` is allowed.
+      Spaces are allowed around square brackets.
       e.g.
       ```lua
        import "java.lang.StringBuilder"
@@ -98,6 +103,10 @@ inside a body.
        StringBuilder("haha")
        --or
        StringBuilder.new("haha")
+       --or
+       new('float[]',1,3,4) --{1,3,4}
+       --or
+       new('float[3]',1,2)  --{1,2,0}
       ```
       
   * <a name='newArray'> **newArray** </a>:  
@@ -107,16 +116,17 @@ inside a body.
       Usage: `newArray(ComponentType,length,initial args...) ` 
       
       The length of initial args must be less than or equal to the length. 
-      If the length==-1 then the length = the length of initial args
+      If the length==-1 then the length = the length of initial args.
+      Function [new](#new) can fully take over the function, so it's not suggested to 
+      use this function.
       
       Alternative: `new(ArrayType,length,initial args...)`
-      ,but the previous one is more efficient.
       
       e.g.
       ```lua
         newArray(class('String'),3,'hfh','hfht')
         --or
-        new(Type('int[]'),4,-1,1,2,3)
+        new('int[]',-1,1,2,3) --array length is derived to be 4
       ```
       Note:Never pass a type into the initial args.Type cast won't be 
       accepted,since only one type is acceptable.Auto conversion will
@@ -147,7 +157,8 @@ inside a body.
       pass in 'int', rather than jni identifier 'I'.
       
       The full name you pass in is the name from **Class#getName**,and the short Name is
-      from **Class#getSimpleName**. 
+      from **Class#getSimpleName**. For array type, both 'java.lang.String[]' or 'String[]' is ok.
+      No space is allowed inner the around the square brackets.
       
       Inner class must pass in qualified name like
       **'View$OnClickListener'** instead of **'View.OnClickListener'** or 
