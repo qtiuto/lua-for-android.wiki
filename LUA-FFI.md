@@ -11,7 +11,7 @@ But there's still some change from the original lua ffi library:
 1. libgcc is not available on Android.
 1. cData array can be iterate by ipairs or pairs and it's length can be retrieved by # operator now.
 1. ffi.metatype should be called once you change any metafield of the metatable for the ctype.Note that the metatable won't be kept by the type.I use another table to store metafields.
-1. more detailed error message
+1. more detailed error message.
 1. several bugs are fixed.
 
 Some known bugs:
