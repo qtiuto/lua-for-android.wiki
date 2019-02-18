@@ -55,7 +55,7 @@
  
 #### [LUA FILE SYSTEM API](LUA-FILE-SYSTEM-API)
 
-#### [LUA FFI API](LUA-FFI)
+#### [LUA FFI API](https://github.com/qtiuto/luaffi/blob/master/README.md)
 
 #### [luasec](https://github.com/brunoos/luasec/wiki)
 
