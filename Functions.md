@@ -22,9 +22,7 @@ inside a body.
     If you import a Type then the returned value is the type and a
     global value named the short name is set.If the short name contains
     the character **'$'**  which is used by inner class name,
-    the character will be changed to **'_'**.If the short name contains **'-'** or
-    **non-ascii** characters, the global value won't be set, but you can still
-    use the return value to get it;
+    the character is treated as **'.'**. If the short name is invalid java name or contains non-ascii characters, the global value won't be set, but you can still use the return value to get it;
     For example，
     
      ```lua
@@ -73,7 +71,7 @@ inside a body.
       and return class list from classdefs since Android L. Dalvik need no optimization as no sort is
       performed, and current art runtime has been optimize by getClassList.
       
-      For **non-ascii** characters or '$' or '-' in class name, see **[import](#import)**
+      For invalid characters in class name, see **[import](#import)**
       
       If a previously imported class has the same name with the a class under the package,
       then the class won't be imported, but the previous class will be set to the global table.
@@ -160,9 +158,8 @@ inside a body.
       from **Class#getSimpleName**. For array type, both 'java.lang.String[]' or 'String[]' is ok.
       No space is allowed inner the around the square brackets.
       
-      Inner class must pass in qualified name like
-      **'View$OnClickListener'** instead of **'View.OnClickListener'** or 
-      **'OnClickListener'**
+      For inner class, **'View$OnClickListener'** ,**'View.OnClickListener'** and 
+      **'OnClickListener'** are all qualified named.
       
       You can put in multiple args actually, and the return values are according to
       the args' number. e.g.
