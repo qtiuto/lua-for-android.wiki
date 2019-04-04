@@ -1,8 +1,8 @@
 **Type** means a java type like **String**,**Object**. 
 **obj** means a java object
   
-Once you have a type from import or Type,you can access its  static 
-   fields  like **Type.name** or  **Type\['name']** and its methods like 
+   Once you have a type from import or Type,you can access its static 
+   fields like **Type.name** or  **Type\['name']** and its methods like 
    **Type.name(...)** or **Type\['name'](...)**. Once you got a java object 
    you can do the similar operation to its non-static fields or methods.
      
@@ -15,13 +15,15 @@ Once you have a type from import or Type,you can access its  static
    To distinguish it,use **(Type or obj).name\[according type]** to operate
    on the field.
    
-   Google ban access to some black list members and warn about gray list members since Android Pie.
-   However, it makes me feel sad cause logcat is performance killer, so I 
+   Google ban access to some black list members and warn about gray list members since Android Pie, so I 
    disable this feature once the lib is loaded. 
      
    **Note:**
      
    **Type.class** will return the class object represented by the type.
+   
+   **Type.innerClass** where **innerClass** is the name of an enclosing type of the type will 
+     return that enclosing type  if exists. However, if any static field or method(including new,class,instanceof, assignableFrom) of that type have the same name, it's returned first. 
    
    **Type.new(args...)** will construct a new object like **[new](Functions#new)** does if no
    static field or method named new in that type.This is syntax sugar for **[new](Functions#new)**. 
