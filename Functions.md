@@ -20,9 +20,9 @@ inside a body.
      ```
      
     If you import a Type then the returned value is the type and a
-    global value named the short name is set.If the short name contains
-    the character **'$'**  which is used by inner class name,
-    the character is treated as **'.'**. If the short name is invalid java name or contains non-ascii characters, the global value won't be set, but you can still use the return value to get it;
+    global value named the short name is set. If the imported class is an inner class, avoid written '$' in the name
+    though this can be handled, but no global value will be setted, instead, changing
+    the character to **'.'**, which makes it like general java syntax. If the short name is invalid java name or contains non-ascii characters, the global value won't be set, but you can still use the return value to get it;
     For example，
     
      ```lua
@@ -32,8 +32,8 @@ inside a body.
         import "android.os.Process"
         Process.myPid()
         --or
-        import "android.view.View$OnClickListener"
-        print(View_OnClickListener.onClick)
+        import "android.view.View.OnClickListener"
+        print(OnClickListener.onClick)
      ```
      
       By default,**"java.lang.\*"**, **"java.util.\*"**, **"android.view.\*"**,
@@ -52,6 +52,8 @@ inside a body.
       ```lua
           using "android.os"
           Process.myPid()
+          using "android.view.View"
+          print(OnClickListener)
           --or
           using "java.lang"
           using(ClassLoader.getSystemClassLoader())
@@ -72,6 +74,8 @@ inside a body.
       performed, and current art runtime has been optimize by getClassList.
       
       For invalid characters in class name, see **[import](#import)**
+
+      You can import an outer class as package to use its inner classes. No "$" is required.
       
       If a previously imported class has the same name with the a class under the package,
       then the class won't be imported, but the previous class will be set to the global table.
