@@ -110,6 +110,8 @@ inside a body.
        --or
        new('float[3]',1,2)  --{1,2,0}
       ```
+      Note: If the type is a primitive type, then passing an argument after the type for this call is the same
+ as a forced conversion, e.g.`print(new('int','2'),int('2'),int.new('2'))--will prints 50 50 50`.See [Value Conversion](Value-Conversion) for detailed.
       
   * <a name='newArray'> **newArray** </a>:  
   
