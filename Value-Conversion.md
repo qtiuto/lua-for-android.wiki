@@ -1,9 +1,9 @@
  
    For **field set** and **method call** or **[proxy](Functions#proxy)** return,lua object will be converted
    automatically according to the type.Type check ha thse same rule in 
-   method deduction.If type check failed,an exception may be thrown
+   method deduction.If type check failed,an exception may be thrown.
      
-   For **primitive types**, value in its range and associated box type.
+   For **primitive types**, the primitive value in its range and its associated box type are valid.
      
    For **char** type, only one-character is acceptable,and return value
    will be converted to one-character string.
@@ -29,5 +29,8 @@
      
    **Userdata** is treated as integer.
       
-   Note: All primitive types accept their boxed types and all boxed types
+   Note: 
+   1. All primitive types accept their boxed types and all boxed types
    accept their primitive types. Autobox and auto-unbox will be performed if necessary.
+   1. If you want to perform a forced conversion to the primitive value, you can do this by wrapping the value 
+to the type you wished is to be, e.g. `local v=char(54);local k=int('g')`. Forced Conversion is allow from any primitive value to any other primitive type except for boolean type which only receives boolean value and its boxed type. 
