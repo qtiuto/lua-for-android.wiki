@@ -31,6 +31,6 @@
       
    Note: 
    1. All primitive types accept their boxed types and all boxed types
-   accept their primitive types. Autobox and auto-unbox will be performed if necessary.
+   accept their primitive types. Auto-box and auto-unbox will be performed if necessary.
    1. If you want to perform a forced conversion to the primitive value, you can do this by wrapping the value 
-to the type you wished is to be, e.g. `local v=char(54);local k=int('g')`. Forced Conversion is allow from any primitive value to any other primitive type except for boolean type which only receives boolean value and its boxed type. 
+to the type you wished is to be, e.g. `local v=char(54);local k=int('g')`. Forced Conversion is allowed from any primitive value to any other primitive type except for boolean type which only receives boolean value and its boxed type. 
