@@ -30,7 +30,7 @@ If type is supplied, the closest type is considered first.
       {methodName1=function() end,methodName2=function () end,...}
    ```
    
-   and the type is a interface, then it's considered as an implementation for the interface.
+   and the type is an interface, then it's considered as an implementation for the interface.
    For a convertible type, no type can be superior to the other,
    so for specified class like Arrays.copyOf, where all th array types
    has the same weight, which method is chosen is unspecified. To clarify
