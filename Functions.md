@@ -233,25 +233,11 @@ inside a body.
   
   * <a name='unbox'> **unbox** </a>:
 
-      UnBox a boxed value,e.g. java.lang.Integer-> int
-      Object will not be changed when unboxing.This method
-      is designed for map operation for type like SparseArray.
+      Unbox a serial boxed value,e.g. **java.lang.Integer-> int**.
+      Other values will not be changed when unboxing and returned as it was.
+      This method is designed for map operation for type like SparseArray.
       
       Usage: 'unbox(boxedValue)'
-      
-  * <a name='charString'> **charString** </a>:  
-  
-      Converts an integer to an one-character string by its value,e.g.
-      10 -> '\n'
-      
-      Usage:`charString(integer)`
-      
-  * <a name='charValue'> **charValue** </a>:  
-  
-      Convert one-character string to an integer by its value,e.g.
-      '\n'-> 10
-      
-      Usage:`charValue(on-character string)`
       
   * <a name='try'> **try** </a>:
     
