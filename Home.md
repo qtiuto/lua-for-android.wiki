@@ -44,7 +44,7 @@
      
 #### [Method Deduction](Method-Deduction)
   
-#### [Automatic Conversion](Automatic-Conversion)
+#### [Value Conversion](Value-Conversion)
             
 #### [Module Name in Lua](Module-Name-in-Lua)
 
