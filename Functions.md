@@ -163,7 +163,7 @@ inside a body.
       No space is allowed inner the around the square brackets.
       
       For inner class, **'View$OnClickListener'** ,**'View.OnClickListener'** and 
-      **'OnClickListener'** are all qualified named.
+      **'OnClickListener'** are all qualified names.
       
       You can put in multiple args actually, and the return values are according to
       the args' number. e.g.
