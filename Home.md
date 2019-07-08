@@ -27,10 +27,6 @@
   * **[object](Functions#object)**  
 
   * **[unbox](Functions#unbox)**
- 
-  * **[charString](Functions#charString)**  
- 
-  * **[charValue](Functions#charValue)**  
   
   * **[try](Functions#try)**    
        
