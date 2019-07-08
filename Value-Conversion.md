@@ -1,7 +1,10 @@
  
    For **field set** and **method call** or **[proxy](Functions#proxy)** return,lua object will be converted
-   automatically according to the type.Type check ha thse same rule in 
-   method deduction.If type check failed,an exception may be thrown.
+   automatically according to the type. Type check have the same rule in 
+   method deduction. If type check failed,an exception will be thrown.
+   
+   To suggest the type you wish the value to be, you can add a type before the argument. This type is used for
+   automatic value conversion and method deduction or object conversion for [object](Functions#object) method
      
    For **primitive types**, the primitive value in its range and its associated box type are valid.
      
